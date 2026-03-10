@@ -1,0 +1,1 @@
+# Clasificacion-de-prendas-con-CNN-en-FashionMNIST-usando-PyTorch
